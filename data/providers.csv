@@ -1,0 +1,501 @@
+provider_id,provider_name,specialty,hospital,city
+PR001,Dr_1,Medical Oncology,Cancer Hospital 7,Boston
+PR002,Dr_2,Radiation Oncology,Cancer Hospital 34,Houston
+PR003,Dr_3,Surgical Oncology,Cancer Hospital 38,Chicago
+PR004,Dr_4,Surgical Oncology,Cancer Hospital 39,Boston
+PR005,Dr_5,Surgical Oncology,Cancer Hospital 38,Boston
+PR006,Dr_6,Surgical Oncology,Cancer Hospital 6,Boston
+PR007,Dr_7,Radiation Oncology,Cancer Hospital 50,Boston
+PR008,Dr_8,Surgical Oncology,Cancer Hospital 37,Houston
+PR009,Dr_9,Surgical Oncology,Cancer Hospital 44,New York
+PR010,Dr_10,Surgical Oncology,Cancer Hospital 10,Seattle
+PR011,Dr_11,Surgical Oncology,Cancer Hospital 24,Houston
+PR012,Dr_12,Medical Oncology,Cancer Hospital 28,New York
+PR013,Dr_13,Medical Oncology,Cancer Hospital 27,Chicago
+PR014,Dr_14,Surgical Oncology,Cancer Hospital 20,Houston
+PR015,Dr_15,Surgical Oncology,Cancer Hospital 46,Chicago
+PR016,Dr_16,Surgical Oncology,Cancer Hospital 13,Houston
+PR017,Dr_17,Radiation Oncology,Cancer Hospital 15,Boston
+PR018,Dr_18,Medical Oncology,Cancer Hospital 34,Boston
+PR019,Dr_19,Radiation Oncology,Cancer Hospital 47,Chicago
+PR020,Dr_20,Medical Oncology,Cancer Hospital 17,Boston
+PR021,Dr_21,Radiation Oncology,Cancer Hospital 34,Seattle
+PR022,Dr_22,Radiation Oncology,Cancer Hospital 4,Chicago
+PR023,Dr_23,Radiation Oncology,Cancer Hospital 50,Seattle
+PR024,Dr_24,Surgical Oncology,Cancer Hospital 44,Chicago
+PR025,Dr_25,Surgical Oncology,Cancer Hospital 25,Chicago
+PR026,Dr_26,Radiation Oncology,Cancer Hospital 28,Boston
+PR027,Dr_27,Surgical Oncology,Cancer Hospital 39,Houston
+PR028,Dr_28,Surgical Oncology,Cancer Hospital 6,Houston
+PR029,Dr_29,Radiation Oncology,Cancer Hospital 44,New York
+PR030,Dr_30,Surgical Oncology,Cancer Hospital 28,New York
+PR031,Dr_31,Surgical Oncology,Cancer Hospital 14,Houston
+PR032,Dr_32,Medical Oncology,Cancer Hospital 6,Seattle
+PR033,Dr_33,Radiation Oncology,Cancer Hospital 21,Houston
+PR034,Dr_34,Medical Oncology,Cancer Hospital 23,Seattle
+PR035,Dr_35,Radiation Oncology,Cancer Hospital 13,New York
+PR036,Dr_36,Medical Oncology,Cancer Hospital 15,Chicago
+PR037,Dr_37,Surgical Oncology,Cancer Hospital 16,Houston
+PR038,Dr_38,Surgical Oncology,Cancer Hospital 6,Seattle
+PR039,Dr_39,Surgical Oncology,Cancer Hospital 42,Seattle
+PR040,Dr_40,Radiation Oncology,Cancer Hospital 33,Boston
+PR041,Dr_41,Surgical Oncology,Cancer Hospital 35,New York
+PR042,Dr_42,Radiation Oncology,Cancer Hospital 2,Boston
+PR043,Dr_43,Medical Oncology,Cancer Hospital 29,Seattle
+PR044,Dr_44,Radiation Oncology,Cancer Hospital 31,New York
+PR045,Dr_45,Surgical Oncology,Cancer Hospital 15,Houston
+PR046,Dr_46,Radiation Oncology,Cancer Hospital 39,Houston
+PR047,Dr_47,Surgical Oncology,Cancer Hospital 3,Seattle
+PR048,Dr_48,Medical Oncology,Cancer Hospital 45,Seattle
+PR049,Dr_49,Surgical Oncology,Cancer Hospital 41,New York
+PR050,Dr_50,Surgical Oncology,Cancer Hospital 10,New York
+PR051,Dr_51,Medical Oncology,Cancer Hospital 30,Chicago
+PR052,Dr_52,Radiation Oncology,Cancer Hospital 34,New York
+PR053,Dr_53,Medical Oncology,Cancer Hospital 45,New York
+PR054,Dr_54,Radiation Oncology,Cancer Hospital 32,New York
+PR055,Dr_55,Medical Oncology,Cancer Hospital 12,Boston
+PR056,Dr_56,Surgical Oncology,Cancer Hospital 43,Houston
+PR057,Dr_57,Radiation Oncology,Cancer Hospital 32,Chicago
+PR058,Dr_58,Medical Oncology,Cancer Hospital 24,New York
+PR059,Dr_59,Surgical Oncology,Cancer Hospital 9,Chicago
+PR060,Dr_60,Surgical Oncology,Cancer Hospital 47,New York
+PR061,Dr_61,Medical Oncology,Cancer Hospital 35,Seattle
+PR062,Dr_62,Medical Oncology,Cancer Hospital 45,Boston
+PR063,Dr_63,Radiation Oncology,Cancer Hospital 40,Seattle
+PR064,Dr_64,Medical Oncology,Cancer Hospital 34,Seattle
+PR065,Dr_65,Surgical Oncology,Cancer Hospital 37,Houston
+PR066,Dr_66,Medical Oncology,Cancer Hospital 14,Seattle
+PR067,Dr_67,Medical Oncology,Cancer Hospital 33,Seattle
+PR068,Dr_68,Surgical Oncology,Cancer Hospital 48,New York
+PR069,Dr_69,Medical Oncology,Cancer Hospital 7,Seattle
+PR070,Dr_70,Surgical Oncology,Cancer Hospital 10,Houston
+PR071,Dr_71,Surgical Oncology,Cancer Hospital 33,Seattle
+PR072,Dr_72,Medical Oncology,Cancer Hospital 21,Chicago
+PR073,Dr_73,Medical Oncology,Cancer Hospital 42,Boston
+PR074,Dr_74,Radiation Oncology,Cancer Hospital 18,Boston
+PR075,Dr_75,Radiation Oncology,Cancer Hospital 44,Seattle
+PR076,Dr_76,Medical Oncology,Cancer Hospital 34,Boston
+PR077,Dr_77,Surgical Oncology,Cancer Hospital 48,Seattle
+PR078,Dr_78,Surgical Oncology,Cancer Hospital 24,Boston
+PR079,Dr_79,Medical Oncology,Cancer Hospital 38,New York
+PR080,Dr_80,Surgical Oncology,Cancer Hospital 26,Boston
+PR081,Dr_81,Radiation Oncology,Cancer Hospital 9,Boston
+PR082,Dr_82,Radiation Oncology,Cancer Hospital 14,Boston
+PR083,Dr_83,Medical Oncology,Cancer Hospital 38,Chicago
+PR084,Dr_84,Medical Oncology,Cancer Hospital 15,Boston
+PR085,Dr_85,Surgical Oncology,Cancer Hospital 5,Chicago
+PR086,Dr_86,Radiation Oncology,Cancer Hospital 28,Houston
+PR087,Dr_87,Medical Oncology,Cancer Hospital 25,Boston
+PR088,Dr_88,Surgical Oncology,Cancer Hospital 32,Boston
+PR089,Dr_89,Medical Oncology,Cancer Hospital 36,Boston
+PR090,Dr_90,Radiation Oncology,Cancer Hospital 9,New York
+PR091,Dr_91,Radiation Oncology,Cancer Hospital 5,Houston
+PR092,Dr_92,Surgical Oncology,Cancer Hospital 24,Houston
+PR093,Dr_93,Radiation Oncology,Cancer Hospital 22,Seattle
+PR094,Dr_94,Medical Oncology,Cancer Hospital 22,Chicago
+PR095,Dr_95,Surgical Oncology,Cancer Hospital 49,Chicago
+PR096,Dr_96,Radiation Oncology,Cancer Hospital 40,Chicago
+PR097,Dr_97,Medical Oncology,Cancer Hospital 10,Houston
+PR098,Dr_98,Surgical Oncology,Cancer Hospital 19,Seattle
+PR099,Dr_99,Surgical Oncology,Cancer Hospital 20,Houston
+PR100,Dr_100,Surgical Oncology,Cancer Hospital 39,Chicago
+PR101,Dr_101,Surgical Oncology,Cancer Hospital 9,Houston
+PR102,Dr_102,Surgical Oncology,Cancer Hospital 1,Seattle
+PR103,Dr_103,Medical Oncology,Cancer Hospital 13,Seattle
+PR104,Dr_104,Radiation Oncology,Cancer Hospital 34,Chicago
+PR105,Dr_105,Medical Oncology,Cancer Hospital 31,Houston
+PR106,Dr_106,Medical Oncology,Cancer Hospital 5,Houston
+PR107,Dr_107,Surgical Oncology,Cancer Hospital 17,Seattle
+PR108,Dr_108,Medical Oncology,Cancer Hospital 18,Chicago
+PR109,Dr_109,Radiation Oncology,Cancer Hospital 19,Boston
+PR110,Dr_110,Radiation Oncology,Cancer Hospital 49,New York
+PR111,Dr_111,Surgical Oncology,Cancer Hospital 16,Boston
+PR112,Dr_112,Radiation Oncology,Cancer Hospital 30,New York
+PR113,Dr_113,Surgical Oncology,Cancer Hospital 12,Seattle
+PR114,Dr_114,Surgical Oncology,Cancer Hospital 3,New York
+PR115,Dr_115,Medical Oncology,Cancer Hospital 7,Houston
+PR116,Dr_116,Radiation Oncology,Cancer Hospital 32,Seattle
+PR117,Dr_117,Medical Oncology,Cancer Hospital 50,New York
+PR118,Dr_118,Surgical Oncology,Cancer Hospital 9,Seattle
+PR119,Dr_119,Radiation Oncology,Cancer Hospital 29,Seattle
+PR120,Dr_120,Surgical Oncology,Cancer Hospital 29,New York
+PR121,Dr_121,Medical Oncology,Cancer Hospital 12,Chicago
+PR122,Dr_122,Surgical Oncology,Cancer Hospital 29,Chicago
+PR123,Dr_123,Radiation Oncology,Cancer Hospital 3,New York
+PR124,Dr_124,Surgical Oncology,Cancer Hospital 15,Seattle
+PR125,Dr_125,Surgical Oncology,Cancer Hospital 38,New York
+PR126,Dr_126,Radiation Oncology,Cancer Hospital 33,Seattle
+PR127,Dr_127,Medical Oncology,Cancer Hospital 34,Boston
+PR128,Dr_128,Radiation Oncology,Cancer Hospital 38,Chicago
+PR129,Dr_129,Radiation Oncology,Cancer Hospital 25,Boston
+PR130,Dr_130,Surgical Oncology,Cancer Hospital 22,Chicago
+PR131,Dr_131,Medical Oncology,Cancer Hospital 23,Chicago
+PR132,Dr_132,Surgical Oncology,Cancer Hospital 7,Boston
+PR133,Dr_133,Medical Oncology,Cancer Hospital 40,Boston
+PR134,Dr_134,Radiation Oncology,Cancer Hospital 19,Boston
+PR135,Dr_135,Medical Oncology,Cancer Hospital 28,Chicago
+PR136,Dr_136,Surgical Oncology,Cancer Hospital 26,New York
+PR137,Dr_137,Surgical Oncology,Cancer Hospital 11,Chicago
+PR138,Dr_138,Surgical Oncology,Cancer Hospital 43,Houston
+PR139,Dr_139,Medical Oncology,Cancer Hospital 11,Boston
+PR140,Dr_140,Surgical Oncology,Cancer Hospital 17,Houston
+PR141,Dr_141,Radiation Oncology,Cancer Hospital 50,New York
+PR142,Dr_142,Medical Oncology,Cancer Hospital 35,Seattle
+PR143,Dr_143,Radiation Oncology,Cancer Hospital 18,Chicago
+PR144,Dr_144,Surgical Oncology,Cancer Hospital 47,New York
+PR145,Dr_145,Surgical Oncology,Cancer Hospital 33,Seattle
+PR146,Dr_146,Surgical Oncology,Cancer Hospital 39,Chicago
+PR147,Dr_147,Radiation Oncology,Cancer Hospital 3,Houston
+PR148,Dr_148,Surgical Oncology,Cancer Hospital 1,Chicago
+PR149,Dr_149,Medical Oncology,Cancer Hospital 38,Boston
+PR150,Dr_150,Radiation Oncology,Cancer Hospital 31,New York
+PR151,Dr_151,Surgical Oncology,Cancer Hospital 11,Seattle
+PR152,Dr_152,Surgical Oncology,Cancer Hospital 15,Boston
+PR153,Dr_153,Medical Oncology,Cancer Hospital 36,Chicago
+PR154,Dr_154,Surgical Oncology,Cancer Hospital 18,Boston
+PR155,Dr_155,Surgical Oncology,Cancer Hospital 33,New York
+PR156,Dr_156,Radiation Oncology,Cancer Hospital 44,Houston
+PR157,Dr_157,Surgical Oncology,Cancer Hospital 29,New York
+PR158,Dr_158,Surgical Oncology,Cancer Hospital 18,Seattle
+PR159,Dr_159,Radiation Oncology,Cancer Hospital 40,Seattle
+PR160,Dr_160,Radiation Oncology,Cancer Hospital 22,Houston
+PR161,Dr_161,Radiation Oncology,Cancer Hospital 25,Boston
+PR162,Dr_162,Radiation Oncology,Cancer Hospital 46,Seattle
+PR163,Dr_163,Radiation Oncology,Cancer Hospital 30,Seattle
+PR164,Dr_164,Surgical Oncology,Cancer Hospital 46,Houston
+PR165,Dr_165,Surgical Oncology,Cancer Hospital 45,Boston
+PR166,Dr_166,Radiation Oncology,Cancer Hospital 5,Boston
+PR167,Dr_167,Surgical Oncology,Cancer Hospital 41,Boston
+PR168,Dr_168,Surgical Oncology,Cancer Hospital 5,New York
+PR169,Dr_169,Radiation Oncology,Cancer Hospital 20,Boston
+PR170,Dr_170,Radiation Oncology,Cancer Hospital 12,Chicago
+PR171,Dr_171,Surgical Oncology,Cancer Hospital 3,Seattle
+PR172,Dr_172,Surgical Oncology,Cancer Hospital 16,Seattle
+PR173,Dr_173,Medical Oncology,Cancer Hospital 40,Chicago
+PR174,Dr_174,Radiation Oncology,Cancer Hospital 13,Seattle
+PR175,Dr_175,Radiation Oncology,Cancer Hospital 48,Seattle
+PR176,Dr_176,Radiation Oncology,Cancer Hospital 42,Seattle
+PR177,Dr_177,Radiation Oncology,Cancer Hospital 29,New York
+PR178,Dr_178,Radiation Oncology,Cancer Hospital 5,Chicago
+PR179,Dr_179,Radiation Oncology,Cancer Hospital 27,Houston
+PR180,Dr_180,Radiation Oncology,Cancer Hospital 35,Houston
+PR181,Dr_181,Medical Oncology,Cancer Hospital 4,Chicago
+PR182,Dr_182,Surgical Oncology,Cancer Hospital 31,Chicago
+PR183,Dr_183,Surgical Oncology,Cancer Hospital 7,Chicago
+PR184,Dr_184,Radiation Oncology,Cancer Hospital 19,Chicago
+PR185,Dr_185,Medical Oncology,Cancer Hospital 12,Chicago
+PR186,Dr_186,Radiation Oncology,Cancer Hospital 14,Chicago
+PR187,Dr_187,Surgical Oncology,Cancer Hospital 23,Chicago
+PR188,Dr_188,Radiation Oncology,Cancer Hospital 16,New York
+PR189,Dr_189,Radiation Oncology,Cancer Hospital 28,Houston
+PR190,Dr_190,Surgical Oncology,Cancer Hospital 34,Chicago
+PR191,Dr_191,Medical Oncology,Cancer Hospital 30,New York
+PR192,Dr_192,Surgical Oncology,Cancer Hospital 44,New York
+PR193,Dr_193,Medical Oncology,Cancer Hospital 22,Chicago
+PR194,Dr_194,Medical Oncology,Cancer Hospital 43,Houston
+PR195,Dr_195,Radiation Oncology,Cancer Hospital 24,New York
+PR196,Dr_196,Surgical Oncology,Cancer Hospital 6,Chicago
+PR197,Dr_197,Radiation Oncology,Cancer Hospital 14,Chicago
+PR198,Dr_198,Radiation Oncology,Cancer Hospital 4,Chicago
+PR199,Dr_199,Radiation Oncology,Cancer Hospital 47,New York
+PR200,Dr_200,Radiation Oncology,Cancer Hospital 10,Houston
+PR201,Dr_201,Surgical Oncology,Cancer Hospital 33,Chicago
+PR202,Dr_202,Radiation Oncology,Cancer Hospital 42,New York
+PR203,Dr_203,Surgical Oncology,Cancer Hospital 41,Houston
+PR204,Dr_204,Surgical Oncology,Cancer Hospital 8,Boston
+PR205,Dr_205,Radiation Oncology,Cancer Hospital 9,Seattle
+PR206,Dr_206,Surgical Oncology,Cancer Hospital 30,Chicago
+PR207,Dr_207,Surgical Oncology,Cancer Hospital 43,New York
+PR208,Dr_208,Radiation Oncology,Cancer Hospital 1,Seattle
+PR209,Dr_209,Surgical Oncology,Cancer Hospital 4,New York
+PR210,Dr_210,Radiation Oncology,Cancer Hospital 9,Houston
+PR211,Dr_211,Surgical Oncology,Cancer Hospital 15,Houston
+PR212,Dr_212,Radiation Oncology,Cancer Hospital 45,Chicago
+PR213,Dr_213,Surgical Oncology,Cancer Hospital 40,Boston
+PR214,Dr_214,Surgical Oncology,Cancer Hospital 11,New York
+PR215,Dr_215,Medical Oncology,Cancer Hospital 47,Chicago
+PR216,Dr_216,Radiation Oncology,Cancer Hospital 28,Chicago
+PR217,Dr_217,Surgical Oncology,Cancer Hospital 20,Chicago
+PR218,Dr_218,Medical Oncology,Cancer Hospital 43,Boston
+PR219,Dr_219,Medical Oncology,Cancer Hospital 18,Chicago
+PR220,Dr_220,Radiation Oncology,Cancer Hospital 29,Chicago
+PR221,Dr_221,Radiation Oncology,Cancer Hospital 35,Chicago
+PR222,Dr_222,Medical Oncology,Cancer Hospital 23,New York
+PR223,Dr_223,Radiation Oncology,Cancer Hospital 14,Boston
+PR224,Dr_224,Surgical Oncology,Cancer Hospital 33,Seattle
+PR225,Dr_225,Surgical Oncology,Cancer Hospital 30,New York
+PR226,Dr_226,Medical Oncology,Cancer Hospital 32,Houston
+PR227,Dr_227,Surgical Oncology,Cancer Hospital 27,Houston
+PR228,Dr_228,Medical Oncology,Cancer Hospital 1,Boston
+PR229,Dr_229,Radiation Oncology,Cancer Hospital 16,Houston
+PR230,Dr_230,Radiation Oncology,Cancer Hospital 7,Boston
+PR231,Dr_231,Surgical Oncology,Cancer Hospital 16,Chicago
+PR232,Dr_232,Medical Oncology,Cancer Hospital 49,New York
+PR233,Dr_233,Radiation Oncology,Cancer Hospital 33,Houston
+PR234,Dr_234,Surgical Oncology,Cancer Hospital 41,Houston
+PR235,Dr_235,Medical Oncology,Cancer Hospital 26,Boston
+PR236,Dr_236,Surgical Oncology,Cancer Hospital 11,Boston
+PR237,Dr_237,Surgical Oncology,Cancer Hospital 8,New York
+PR238,Dr_238,Surgical Oncology,Cancer Hospital 26,Houston
+PR239,Dr_239,Surgical Oncology,Cancer Hospital 27,Houston
+PR240,Dr_240,Radiation Oncology,Cancer Hospital 39,New York
+PR241,Dr_241,Medical Oncology,Cancer Hospital 50,Chicago
+PR242,Dr_242,Medical Oncology,Cancer Hospital 49,Houston
+PR243,Dr_243,Radiation Oncology,Cancer Hospital 2,New York
+PR244,Dr_244,Radiation Oncology,Cancer Hospital 8,Houston
+PR245,Dr_245,Surgical Oncology,Cancer Hospital 38,New York
+PR246,Dr_246,Medical Oncology,Cancer Hospital 39,Houston
+PR247,Dr_247,Surgical Oncology,Cancer Hospital 48,Chicago
+PR248,Dr_248,Radiation Oncology,Cancer Hospital 31,Seattle
+PR249,Dr_249,Surgical Oncology,Cancer Hospital 39,Seattle
+PR250,Dr_250,Surgical Oncology,Cancer Hospital 30,New York
+PR251,Dr_251,Surgical Oncology,Cancer Hospital 10,Chicago
+PR252,Dr_252,Medical Oncology,Cancer Hospital 35,Seattle
+PR253,Dr_253,Surgical Oncology,Cancer Hospital 47,Houston
+PR254,Dr_254,Radiation Oncology,Cancer Hospital 30,Boston
+PR255,Dr_255,Surgical Oncology,Cancer Hospital 31,Chicago
+PR256,Dr_256,Radiation Oncology,Cancer Hospital 26,New York
+PR257,Dr_257,Surgical Oncology,Cancer Hospital 14,Boston
+PR258,Dr_258,Medical Oncology,Cancer Hospital 10,Seattle
+PR259,Dr_259,Medical Oncology,Cancer Hospital 6,Seattle
+PR260,Dr_260,Medical Oncology,Cancer Hospital 2,Houston
+PR261,Dr_261,Medical Oncology,Cancer Hospital 15,Seattle
+PR262,Dr_262,Medical Oncology,Cancer Hospital 16,Seattle
+PR263,Dr_263,Radiation Oncology,Cancer Hospital 5,Boston
+PR264,Dr_264,Radiation Oncology,Cancer Hospital 48,Chicago
+PR265,Dr_265,Radiation Oncology,Cancer Hospital 2,Houston
+PR266,Dr_266,Medical Oncology,Cancer Hospital 50,Seattle
+PR267,Dr_267,Medical Oncology,Cancer Hospital 25,Chicago
+PR268,Dr_268,Radiation Oncology,Cancer Hospital 11,Chicago
+PR269,Dr_269,Surgical Oncology,Cancer Hospital 48,New York
+PR270,Dr_270,Surgical Oncology,Cancer Hospital 18,Chicago
+PR271,Dr_271,Surgical Oncology,Cancer Hospital 12,Chicago
+PR272,Dr_272,Medical Oncology,Cancer Hospital 6,Boston
+PR273,Dr_273,Radiation Oncology,Cancer Hospital 19,Chicago
+PR274,Dr_274,Medical Oncology,Cancer Hospital 15,Seattle
+PR275,Dr_275,Radiation Oncology,Cancer Hospital 5,Houston
+PR276,Dr_276,Medical Oncology,Cancer Hospital 3,Chicago
+PR277,Dr_277,Surgical Oncology,Cancer Hospital 32,Seattle
+PR278,Dr_278,Surgical Oncology,Cancer Hospital 9,Chicago
+PR279,Dr_279,Radiation Oncology,Cancer Hospital 13,Boston
+PR280,Dr_280,Medical Oncology,Cancer Hospital 28,New York
+PR281,Dr_281,Radiation Oncology,Cancer Hospital 2,Houston
+PR282,Dr_282,Radiation Oncology,Cancer Hospital 22,New York
+PR283,Dr_283,Surgical Oncology,Cancer Hospital 43,Houston
+PR284,Dr_284,Surgical Oncology,Cancer Hospital 39,New York
+PR285,Dr_285,Medical Oncology,Cancer Hospital 3,Houston
+PR286,Dr_286,Surgical Oncology,Cancer Hospital 43,New York
+PR287,Dr_287,Medical Oncology,Cancer Hospital 47,Boston
+PR288,Dr_288,Radiation Oncology,Cancer Hospital 12,Seattle
+PR289,Dr_289,Radiation Oncology,Cancer Hospital 24,Boston
+PR290,Dr_290,Surgical Oncology,Cancer Hospital 3,Houston
+PR291,Dr_291,Radiation Oncology,Cancer Hospital 4,New York
+PR292,Dr_292,Medical Oncology,Cancer Hospital 9,Houston
+PR293,Dr_293,Surgical Oncology,Cancer Hospital 18,New York
+PR294,Dr_294,Surgical Oncology,Cancer Hospital 14,New York
+PR295,Dr_295,Radiation Oncology,Cancer Hospital 13,Seattle
+PR296,Dr_296,Radiation Oncology,Cancer Hospital 15,Boston
+PR297,Dr_297,Surgical Oncology,Cancer Hospital 45,Seattle
+PR298,Dr_298,Surgical Oncology,Cancer Hospital 45,Houston
+PR299,Dr_299,Medical Oncology,Cancer Hospital 41,Houston
+PR300,Dr_300,Surgical Oncology,Cancer Hospital 29,Boston
+PR301,Dr_301,Medical Oncology,Cancer Hospital 26,Boston
+PR302,Dr_302,Radiation Oncology,Cancer Hospital 41,Houston
+PR303,Dr_303,Radiation Oncology,Cancer Hospital 50,Seattle
+PR304,Dr_304,Radiation Oncology,Cancer Hospital 20,Boston
+PR305,Dr_305,Radiation Oncology,Cancer Hospital 25,Chicago
+PR306,Dr_306,Surgical Oncology,Cancer Hospital 44,Houston
+PR307,Dr_307,Radiation Oncology,Cancer Hospital 15,Houston
+PR308,Dr_308,Medical Oncology,Cancer Hospital 47,Seattle
+PR309,Dr_309,Surgical Oncology,Cancer Hospital 35,Boston
+PR310,Dr_310,Radiation Oncology,Cancer Hospital 23,New York
+PR311,Dr_311,Medical Oncology,Cancer Hospital 39,Boston
+PR312,Dr_312,Medical Oncology,Cancer Hospital 46,Seattle
+PR313,Dr_313,Radiation Oncology,Cancer Hospital 41,New York
+PR314,Dr_314,Medical Oncology,Cancer Hospital 32,New York
+PR315,Dr_315,Surgical Oncology,Cancer Hospital 30,Chicago
+PR316,Dr_316,Medical Oncology,Cancer Hospital 48,Houston
+PR317,Dr_317,Radiation Oncology,Cancer Hospital 19,Chicago
+PR318,Dr_318,Surgical Oncology,Cancer Hospital 27,Chicago
+PR319,Dr_319,Medical Oncology,Cancer Hospital 2,New York
+PR320,Dr_320,Medical Oncology,Cancer Hospital 5,Chicago
+PR321,Dr_321,Surgical Oncology,Cancer Hospital 49,Seattle
+PR322,Dr_322,Medical Oncology,Cancer Hospital 27,Boston
+PR323,Dr_323,Radiation Oncology,Cancer Hospital 44,Chicago
+PR324,Dr_324,Medical Oncology,Cancer Hospital 28,Boston
+PR325,Dr_325,Surgical Oncology,Cancer Hospital 10,New York
+PR326,Dr_326,Surgical Oncology,Cancer Hospital 6,Boston
+PR327,Dr_327,Radiation Oncology,Cancer Hospital 2,Houston
+PR328,Dr_328,Medical Oncology,Cancer Hospital 49,Chicago
+PR329,Dr_329,Radiation Oncology,Cancer Hospital 11,Seattle
+PR330,Dr_330,Radiation Oncology,Cancer Hospital 32,Houston
+PR331,Dr_331,Surgical Oncology,Cancer Hospital 48,Seattle
+PR332,Dr_332,Radiation Oncology,Cancer Hospital 1,Seattle
+PR333,Dr_333,Medical Oncology,Cancer Hospital 15,Houston
+PR334,Dr_334,Surgical Oncology,Cancer Hospital 30,Boston
+PR335,Dr_335,Surgical Oncology,Cancer Hospital 11,Boston
+PR336,Dr_336,Medical Oncology,Cancer Hospital 30,Chicago
+PR337,Dr_337,Radiation Oncology,Cancer Hospital 24,Chicago
+PR338,Dr_338,Radiation Oncology,Cancer Hospital 7,Houston
+PR339,Dr_339,Medical Oncology,Cancer Hospital 14,New York
+PR340,Dr_340,Medical Oncology,Cancer Hospital 27,Chicago
+PR341,Dr_341,Surgical Oncology,Cancer Hospital 35,New York
+PR342,Dr_342,Radiation Oncology,Cancer Hospital 6,Chicago
+PR343,Dr_343,Radiation Oncology,Cancer Hospital 26,Chicago
+PR344,Dr_344,Medical Oncology,Cancer Hospital 5,Seattle
+PR345,Dr_345,Surgical Oncology,Cancer Hospital 13,Chicago
+PR346,Dr_346,Radiation Oncology,Cancer Hospital 20,Boston
+PR347,Dr_347,Medical Oncology,Cancer Hospital 17,Chicago
+PR348,Dr_348,Surgical Oncology,Cancer Hospital 49,Houston
+PR349,Dr_349,Medical Oncology,Cancer Hospital 21,Seattle
+PR350,Dr_350,Medical Oncology,Cancer Hospital 1,Chicago
+PR351,Dr_351,Radiation Oncology,Cancer Hospital 4,Chicago
+PR352,Dr_352,Radiation Oncology,Cancer Hospital 36,Seattle
+PR353,Dr_353,Radiation Oncology,Cancer Hospital 41,New York
+PR354,Dr_354,Medical Oncology,Cancer Hospital 41,New York
+PR355,Dr_355,Radiation Oncology,Cancer Hospital 5,Boston
+PR356,Dr_356,Medical Oncology,Cancer Hospital 2,Seattle
+PR357,Dr_357,Radiation Oncology,Cancer Hospital 48,Boston
+PR358,Dr_358,Medical Oncology,Cancer Hospital 8,Boston
+PR359,Dr_359,Medical Oncology,Cancer Hospital 2,Houston
+PR360,Dr_360,Radiation Oncology,Cancer Hospital 3,Chicago
+PR361,Dr_361,Surgical Oncology,Cancer Hospital 37,Boston
+PR362,Dr_362,Radiation Oncology,Cancer Hospital 6,Boston
+PR363,Dr_363,Radiation Oncology,Cancer Hospital 18,Boston
+PR364,Dr_364,Medical Oncology,Cancer Hospital 45,Seattle
+PR365,Dr_365,Radiation Oncology,Cancer Hospital 29,Houston
+PR366,Dr_366,Surgical Oncology,Cancer Hospital 24,Boston
+PR367,Dr_367,Radiation Oncology,Cancer Hospital 34,Boston
+PR368,Dr_368,Surgical Oncology,Cancer Hospital 28,Houston
+PR369,Dr_369,Medical Oncology,Cancer Hospital 7,New York
+PR370,Dr_370,Medical Oncology,Cancer Hospital 11,New York
+PR371,Dr_371,Radiation Oncology,Cancer Hospital 35,Houston
+PR372,Dr_372,Medical Oncology,Cancer Hospital 26,Seattle
+PR373,Dr_373,Surgical Oncology,Cancer Hospital 31,New York
+PR374,Dr_374,Medical Oncology,Cancer Hospital 16,Chicago
+PR375,Dr_375,Surgical Oncology,Cancer Hospital 21,New York
+PR376,Dr_376,Medical Oncology,Cancer Hospital 18,Boston
+PR377,Dr_377,Radiation Oncology,Cancer Hospital 8,Seattle
+PR378,Dr_378,Radiation Oncology,Cancer Hospital 37,Seattle
+PR379,Dr_379,Radiation Oncology,Cancer Hospital 29,Houston
+PR380,Dr_380,Surgical Oncology,Cancer Hospital 26,Boston
+PR381,Dr_381,Radiation Oncology,Cancer Hospital 34,Seattle
+PR382,Dr_382,Radiation Oncology,Cancer Hospital 48,New York
+PR383,Dr_383,Medical Oncology,Cancer Hospital 21,New York
+PR384,Dr_384,Surgical Oncology,Cancer Hospital 29,Boston
+PR385,Dr_385,Radiation Oncology,Cancer Hospital 46,Houston
+PR386,Dr_386,Medical Oncology,Cancer Hospital 44,Houston
+PR387,Dr_387,Radiation Oncology,Cancer Hospital 1,Chicago
+PR388,Dr_388,Radiation Oncology,Cancer Hospital 21,Chicago
+PR389,Dr_389,Radiation Oncology,Cancer Hospital 16,New York
+PR390,Dr_390,Radiation Oncology,Cancer Hospital 10,Houston
+PR391,Dr_391,Surgical Oncology,Cancer Hospital 25,Chicago
+PR392,Dr_392,Surgical Oncology,Cancer Hospital 5,Boston
+PR393,Dr_393,Medical Oncology,Cancer Hospital 35,Houston
+PR394,Dr_394,Surgical Oncology,Cancer Hospital 5,Seattle
+PR395,Dr_395,Radiation Oncology,Cancer Hospital 41,Chicago
+PR396,Dr_396,Radiation Oncology,Cancer Hospital 25,Boston
+PR397,Dr_397,Medical Oncology,Cancer Hospital 42,Chicago
+PR398,Dr_398,Radiation Oncology,Cancer Hospital 22,Seattle
+PR399,Dr_399,Surgical Oncology,Cancer Hospital 14,Chicago
+PR400,Dr_400,Surgical Oncology,Cancer Hospital 26,Boston
+PR401,Dr_401,Radiation Oncology,Cancer Hospital 20,Seattle
+PR402,Dr_402,Surgical Oncology,Cancer Hospital 12,Chicago
+PR403,Dr_403,Surgical Oncology,Cancer Hospital 27,Houston
+PR404,Dr_404,Medical Oncology,Cancer Hospital 44,Boston
+PR405,Dr_405,Medical Oncology,Cancer Hospital 22,Boston
+PR406,Dr_406,Radiation Oncology,Cancer Hospital 30,Seattle
+PR407,Dr_407,Medical Oncology,Cancer Hospital 14,Houston
+PR408,Dr_408,Radiation Oncology,Cancer Hospital 27,Houston
+PR409,Dr_409,Radiation Oncology,Cancer Hospital 43,Boston
+PR410,Dr_410,Medical Oncology,Cancer Hospital 42,Boston
+PR411,Dr_411,Radiation Oncology,Cancer Hospital 4,Seattle
+PR412,Dr_412,Radiation Oncology,Cancer Hospital 50,Seattle
+PR413,Dr_413,Radiation Oncology,Cancer Hospital 26,New York
+PR414,Dr_414,Radiation Oncology,Cancer Hospital 32,Boston
+PR415,Dr_415,Surgical Oncology,Cancer Hospital 7,New York
+PR416,Dr_416,Medical Oncology,Cancer Hospital 3,Chicago
+PR417,Dr_417,Radiation Oncology,Cancer Hospital 43,Chicago
+PR418,Dr_418,Medical Oncology,Cancer Hospital 41,Chicago
+PR419,Dr_419,Medical Oncology,Cancer Hospital 48,Boston
+PR420,Dr_420,Medical Oncology,Cancer Hospital 15,Chicago
+PR421,Dr_421,Surgical Oncology,Cancer Hospital 1,Houston
+PR422,Dr_422,Surgical Oncology,Cancer Hospital 12,Houston
+PR423,Dr_423,Medical Oncology,Cancer Hospital 45,Houston
+PR424,Dr_424,Surgical Oncology,Cancer Hospital 34,Seattle
+PR425,Dr_425,Medical Oncology,Cancer Hospital 33,Boston
+PR426,Dr_426,Medical Oncology,Cancer Hospital 16,Chicago
+PR427,Dr_427,Medical Oncology,Cancer Hospital 49,Seattle
+PR428,Dr_428,Radiation Oncology,Cancer Hospital 29,New York
+PR429,Dr_429,Surgical Oncology,Cancer Hospital 15,Chicago
+PR430,Dr_430,Surgical Oncology,Cancer Hospital 12,New York
+PR431,Dr_431,Radiation Oncology,Cancer Hospital 20,Boston
+PR432,Dr_432,Surgical Oncology,Cancer Hospital 32,Seattle
+PR433,Dr_433,Radiation Oncology,Cancer Hospital 43,Houston
+PR434,Dr_434,Radiation Oncology,Cancer Hospital 45,Houston
+PR435,Dr_435,Medical Oncology,Cancer Hospital 27,Houston
+PR436,Dr_436,Surgical Oncology,Cancer Hospital 38,New York
+PR437,Dr_437,Radiation Oncology,Cancer Hospital 44,New York
+PR438,Dr_438,Surgical Oncology,Cancer Hospital 46,Seattle
+PR439,Dr_439,Radiation Oncology,Cancer Hospital 2,Boston
+PR440,Dr_440,Medical Oncology,Cancer Hospital 2,New York
+PR441,Dr_441,Medical Oncology,Cancer Hospital 6,Houston
+PR442,Dr_442,Medical Oncology,Cancer Hospital 35,Seattle
+PR443,Dr_443,Medical Oncology,Cancer Hospital 14,Chicago
+PR444,Dr_444,Radiation Oncology,Cancer Hospital 11,Houston
+PR445,Dr_445,Radiation Oncology,Cancer Hospital 1,Houston
+PR446,Dr_446,Radiation Oncology,Cancer Hospital 31,Chicago
+PR447,Dr_447,Radiation Oncology,Cancer Hospital 15,New York
+PR448,Dr_448,Surgical Oncology,Cancer Hospital 17,Boston
+PR449,Dr_449,Surgical Oncology,Cancer Hospital 31,Houston
+PR450,Dr_450,Surgical Oncology,Cancer Hospital 31,Boston
+PR451,Dr_451,Surgical Oncology,Cancer Hospital 28,Houston
+PR452,Dr_452,Surgical Oncology,Cancer Hospital 24,Boston
+PR453,Dr_453,Surgical Oncology,Cancer Hospital 9,Chicago
+PR454,Dr_454,Medical Oncology,Cancer Hospital 8,Houston
+PR455,Dr_455,Medical Oncology,Cancer Hospital 46,Boston
+PR456,Dr_456,Medical Oncology,Cancer Hospital 5,Chicago
+PR457,Dr_457,Surgical Oncology,Cancer Hospital 47,Seattle
+PR458,Dr_458,Surgical Oncology,Cancer Hospital 46,Houston
+PR459,Dr_459,Radiation Oncology,Cancer Hospital 35,Houston
+PR460,Dr_460,Medical Oncology,Cancer Hospital 2,New York
+PR461,Dr_461,Surgical Oncology,Cancer Hospital 15,Seattle
+PR462,Dr_462,Radiation Oncology,Cancer Hospital 15,Chicago
+PR463,Dr_463,Surgical Oncology,Cancer Hospital 4,Seattle
+PR464,Dr_464,Medical Oncology,Cancer Hospital 17,Seattle
+PR465,Dr_465,Surgical Oncology,Cancer Hospital 10,Houston
+PR466,Dr_466,Medical Oncology,Cancer Hospital 33,Boston
+PR467,Dr_467,Surgical Oncology,Cancer Hospital 18,Boston
+PR468,Dr_468,Surgical Oncology,Cancer Hospital 16,Chicago
+PR469,Dr_469,Medical Oncology,Cancer Hospital 45,Boston
+PR470,Dr_470,Medical Oncology,Cancer Hospital 13,Houston
+PR471,Dr_471,Radiation Oncology,Cancer Hospital 16,Boston
+PR472,Dr_472,Surgical Oncology,Cancer Hospital 36,Houston
+PR473,Dr_473,Radiation Oncology,Cancer Hospital 42,New York
+PR474,Dr_474,Radiation Oncology,Cancer Hospital 24,Boston
+PR475,Dr_475,Medical Oncology,Cancer Hospital 5,New York
+PR476,Dr_476,Radiation Oncology,Cancer Hospital 43,Chicago
+PR477,Dr_477,Radiation Oncology,Cancer Hospital 1,Chicago
+PR478,Dr_478,Radiation Oncology,Cancer Hospital 26,Boston
+PR479,Dr_479,Surgical Oncology,Cancer Hospital 37,Boston
+PR480,Dr_480,Medical Oncology,Cancer Hospital 12,Boston
+PR481,Dr_481,Surgical Oncology,Cancer Hospital 31,Chicago
+PR482,Dr_482,Surgical Oncology,Cancer Hospital 18,Houston
+PR483,Dr_483,Surgical Oncology,Cancer Hospital 7,Chicago
+PR484,Dr_484,Surgical Oncology,Cancer Hospital 15,New York
+PR485,Dr_485,Medical Oncology,Cancer Hospital 32,Houston
+PR486,Dr_486,Medical Oncology,Cancer Hospital 44,Houston
+PR487,Dr_487,Radiation Oncology,Cancer Hospital 35,Houston
+PR488,Dr_488,Radiation Oncology,Cancer Hospital 47,New York
+PR489,Dr_489,Surgical Oncology,Cancer Hospital 2,Houston
+PR490,Dr_490,Radiation Oncology,Cancer Hospital 18,Chicago
+PR491,Dr_491,Surgical Oncology,Cancer Hospital 46,Boston
+PR492,Dr_492,Medical Oncology,Cancer Hospital 35,Houston
+PR493,Dr_493,Surgical Oncology,Cancer Hospital 28,Houston
+PR494,Dr_494,Medical Oncology,Cancer Hospital 10,Chicago
+PR495,Dr_495,Medical Oncology,Cancer Hospital 41,Seattle
+PR496,Dr_496,Surgical Oncology,Cancer Hospital 24,Houston
+PR497,Dr_497,Surgical Oncology,Cancer Hospital 41,Houston
+PR498,Dr_498,Surgical Oncology,Cancer Hospital 6,New York
+PR499,Dr_499,Medical Oncology,Cancer Hospital 8,Houston
+PR500,Dr_500,Radiation Oncology,Cancer Hospital 30,Chicago
